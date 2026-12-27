@@ -14,6 +14,7 @@ My goal is to **connect networking theory with practical experience** and streng
 - 🧮 **IP Addressing & Subnetting:** Exercises to understand network addressing and organize devices into subnets.
 - 🛣️ **Routing & Connectivity:** Practice configuring communication between different networks (static, RIP, OSPF, and EIGRP).
 - 🧪 **Network Simulations:** Cisco Packet Tracer projects for exploring network behavior.
+- 🏗️ **Self-Directed Projects:** Complete, multi-topic network designs built around realistic scenarios (starting with Mike's Coffee Shop).
 - 🔍 **Verification & Troubleshooting:** Commands, connectivity tests, and evidence used to evaluate configurations.
 - 📝 **Learning Notes:** Configuration decisions, challenges, and lessons learned.
 
@@ -35,9 +36,10 @@ Each activity includes the files and documentation relevant to its requirements.
 The repository is organized as a **learning journey by topic**, rather than as a flat collection of class assignments:
 
 ```text
-topics/       # Activities grouped by networking topic
+topics/       # Activities grouped by networking topic (the building blocks)
   ├─ labs/    # Guided / class activities
-  └─ exercises/  # Additional practice and self-directed labs
+  └─ exercises/  # Additional practice
+projects/     # Self-directed, multi-topic projects applying those building blocks
 docs/         # Notes, templates, and progress tracking
 ```
 
@@ -81,6 +83,14 @@ See the [routing topic overview](topics/03-routing/README.md) for the full break
 | Exercise | Single-Area OSPF | [README](topics/03-routing/dynamic/ospf/exercises/01-ospf-single-area/README.md) | [topology.pkt](topics/03-routing/dynamic/ospf/exercises/01-ospf-single-area/topology.pkt) |
 | Exercise | EIGRP Redundant Enterprise Network | [README](topics/03-routing/dynamic/eigrp/exercises/01-eigrp-redundant-enterprise/README.md) | [topology.pkt](topics/03-routing/dynamic/eigrp/exercises/01-eigrp-redundant-enterprise/topology.pkt) |
 
+## 🏗️ Self-Directed Projects
+
+Multi-topic network designs built around a realistic scenario. See the [projects overview](projects/README.md) for what belongs here.
+
+| # | Project | Documentation |
+| --- | --- | --- |
+| 01 | Mike's Coffee Shop Network (VLANs, router-on-a-stick, SSH, DHCP, ACLs, guest Wi-Fi) | [README](projects/01-coffee-shop-network/README.md) |
+
 ## 📝 Learning Approach
 
 I want to understand the reasoning behind a working network and develop the skills to troubleshoot it independently.
@@ -101,6 +111,7 @@ A successful connectivity test is one part of the process. Explaining **why comm
 - [Progress tracker](docs/progress.md) — what's done, what's in progress, and what's next.
 - [Concept notes](docs/notes/README.md) — reusable cheat sheets and explanations.
 - [Activity README template](docs/templates/activity-readme.md) — structure for new entries.
+- [Project README template](docs/templates/project-readme.md) — structure for new self-directed projects.
 
 ## 🌱 The Bigger Picture
 

@@ -18,3 +18,7 @@ Desktop.ini
 .env
 .env.*
 !.env.example
+
+# External tutorial source material (reference only, not project deliverables)
+/*.mp4
+/Transcript.txt
