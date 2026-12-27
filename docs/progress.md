@@ -13,6 +13,12 @@ A snapshot of the topics covered so far in this repository.
 | OSPF | Single-area OSPF | Done |
 | EIGRP | Redundant enterprise network | Done |
 
+## 🏗️ Self-Directed Projects
+
+| Project | Topics combined | Status |
+| --- | --- | --- |
+| [Mike's Coffee Shop Network](../projects/01-coffee-shop-network/README.md) | VLANs, trunking, router-on-a-stick, SSH, DHCP, ACLs, guest Wi-Fi | Build complete — verification outputs to be added |
+
 ## 🧪 Concepts to Reinforce
 
 - Documenting actual CLI outputs and screenshots for every activity.
