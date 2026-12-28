@@ -6,7 +6,7 @@ A snapshot of the topics covered so far in this repository.
 
 | Topic | Activities | Status |
 | --- | --- | --- |
-| Network fundamentals | Create a Simple Network | Done |
+| Network fundamentals | Create a Simple Network; Configure a Wireless Router and Client | Done |
 | Switching & VLANs | VLAN Configuration (router-on-a-stick) | Done |
 | Static routing | Basics, exit-interface, next-hop, three-router six-LAN | Done |
 | RIP / RIPv2 | Basics, four-router ring, three-router six-LAN | Done |

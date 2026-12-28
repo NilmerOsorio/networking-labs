@@ -60,6 +60,7 @@ To explore an activity, read its documentation and open its `.pkt` or `.pka` fil
 | Type | Activity | Documentation | Packet Tracer |
 | --- | --- | --- | --- |
 | Lab | Create a Simple Network | [README](topics/01-network-fundamentals/labs/01-create-a-simple-network/README.md) | [topology.pka](topics/01-network-fundamentals/labs/01-create-a-simple-network/topology.pka) |
+| Lab | Configure a Wireless Router and Client | [README](topics/01-network-fundamentals/labs/02-configure-a-wireless-router-and-client/README.md) | [topology.pka](topics/01-network-fundamentals/labs/02-configure-a-wireless-router-and-client/topology.pka) |
 
 ### 02 — Switching & VLANs
 
